@@ -1,0 +1,15 @@
+{
+  "name": "circuit-breaker-id-web",
+  "version": "1.0.0",
+  "description": "Sistema de Gerenciamento de Disjuntores Industriais",
+  "scripts": {
+    "deploy:surge": "surge . circuit-breaker-id.surge.sh",
+    "deploy:netlify": "netlify deploy --prod --dir=."
+  },
+  "keywords": [
+    "circuit-breaker",
+    "industrial",
+    "management"
+  ],
+  "license": "MIT"
+}
